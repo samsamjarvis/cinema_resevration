@@ -1,0 +1,119 @@
+2025-09-10 05:23:28,903 - __main__ - INFO - Application initialized
+2025-09-10 05:23:33,571 - __main__ - INFO - Application initialized
+2025-09-10 05:24:39,813 - __main__ - INFO - Application initialized
+2025-09-10 05:24:41,893 - __main__ - WARNING - Invalid menu option selected: [F
+2025-09-10 05:24:50,411 - __main__ - INFO - User attempting to create account with username: sam
+2025-09-10 05:25:34,388 - __main__ - INFO - User account created successfully: sam
+2025-09-10 05:25:57,208 - __main__ - INFO - User attempting to create account with username: moein
+2025-09-10 05:26:37,838 - __main__ - INFO - User account created successfully: moein
+2025-09-10 05:27:15,002 - __main__ - INFO - Login attempt for username: sam
+2025-09-10 05:27:17,291 - __main__ - WARNING - Login failed - incorrect password for user: sam
+2025-09-10 05:27:25,327 - __main__ - INFO - Login attempt for username: sam
+2025-09-10 05:27:28,193 - __main__ - WARNING - Login failed - incorrect password for user: sam
+2025-09-10 05:27:35,351 - __main__ - INFO - Login attempt for username: sam
+2025-09-10 05:27:38,335 - __main__ - WARNING - Login failed - incorrect password for user: sam
+2025-09-10 05:27:47,133 - __main__ - INFO - Login attempt for username: moein
+2025-09-10 05:27:49,487 - __main__ - INFO - Login successful for user: moein
+2025-09-10 05:28:03,103 - __main__ - INFO - Login attempt for username: sam
+2025-09-10 05:28:07,888 - __main__ - WARNING - Login failed - incorrect password for user: sam
+2025-09-10 05:28:11,855 - __main__ - INFO - Login attempt for username: sam
+2025-09-10 05:28:14,072 - __main__ - WARNING - Login failed - incorrect password for user: sam
+2025-09-10 05:28:18,795 - __main__ - INFO - Login attempt for username: sam
+2025-09-10 05:28:20,599 - __main__ - WARNING - Login failed - incorrect password for user: sam
+2025-09-10 05:28:26,264 - __main__ - INFO - Login attempt for username: moein
+2025-09-10 05:28:32,522 - __main__ - INFO - Login successful for user: moein
+2025-09-10 05:28:34,938 - __main__ - INFO - User moein attempting to change password
+2025-09-10 05:28:49,110 - __main__ - INFO - Password changed successfully for user: moein
+2025-09-11 00:03:25,377 - __main__ - INFO - Application initialized
+2025-09-11 00:03:33,063 - __main__ - INFO - User attempting to create account with username: sam
+2025-09-11 00:03:33,063 - __main__ - WARNING - Username already exists: sam
+2025-09-11 00:03:40,494 - __main__ - INFO - User attempting to create account with username: ali
+2025-09-11 00:04:29,096 - __main__ - INFO - User account created successfully: ali
+2025-09-11 00:05:31,928 - __main__ - INFO - Login attempt for username: sam
+2025-09-11 00:05:35,678 - __main__ - WARNING - Login failed - incorrect password for user: sam
+2025-09-11 00:05:40,305 - __main__ - INFO - Login attempt for username: moein
+2025-09-11 00:05:43,032 - __main__ - WARNING - Login failed - incorrect password for user: moein
+2025-09-11 00:05:46,114 - __main__ - INFO - Login attempt for username: 1383
+2025-09-11 00:05:58,977 - __main__ - WARNING - Login failed - user not found: 1383
+2025-09-11 00:06:17,409 - __main__ - INFO - Login attempt for username: moein 
+2025-09-11 00:06:20,837 - __main__ - WARNING - Login failed - user not found: moein 
+2025-09-11 00:06:30,998 - __main__ - INFO - Application exited by user
+2025-09-11 00:06:33,346 - __main__ - INFO - Application initialized
+2025-09-11 00:06:36,634 - __main__ - INFO - User attempting to create account with username: sam
+2025-09-11 00:07:23,492 - __main__ - INFO - User account created successfully: sam
+2025-09-11 00:07:41,675 - __main__ - INFO - Login attempt for username: sam
+2025-09-11 00:07:44,628 - __main__ - INFO - Login successful for user: sam
+2025-09-11 00:08:01,215 - __main__ - ERROR - Error in cinema_reservation: invalid literal for int() with base 10: ''
+2025-09-11 00:08:06,834 - __main__ - INFO - User sam viewing reservations
+2025-09-11 00:18:50,593 - __main__ - INFO - Application initialized
+2025-09-11 00:18:54,138 - __main__ - INFO - Login attempt for username: sam
+2025-09-11 00:18:56,475 - __main__ - INFO - Login successful for user: sam
+2025-09-11 11:00:13,943 - __main__ - INFO - Application initialized
+2025-09-13 15:48:57,197 - __main__ - INFO - Application initialized
+2025-09-13 15:49:03,770 - __main__ - INFO - User attempting to create account with username: aboli
+2025-09-13 15:49:37,690 - __main__ - ERROR - Invalid birthday format entered
+2025-09-13 15:49:42,414 - __main__ - INFO - Application initialized
+2025-09-13 15:49:50,426 - __main__ - INFO - User attempting to create account with username: aboli
+2025-09-13 15:50:55,524 - __main__ - INFO - User account created successfully: aboli
+2025-09-13 15:52:22,714 - __main__ - INFO - Login attempt for username: aboli
+2025-09-13 15:52:26,371 - __main__ - INFO - Login successful for user: aboli
+2025-09-13 15:52:30,931 - __main__ - INFO - User aboli viewed their information
+2025-09-13 15:52:37,977 - __main__ - INFO - User aboli viewed their information
+2025-09-13 15:53:45,803 - __main__ - INFO - User aboli checked balance
+2025-09-13 15:54:38,003 - __main__ - INFO - Application exited by user
+2025-09-19 21:55:01,005 - __main__ - INFO - Application initialized
+2025-09-19 21:55:07,431 - __main__ - INFO - User attempting to create account with username: sam 
+2025-09-19 21:56:04,694 - __main__ - INFO - User account created successfully: sam 
+2025-09-19 21:56:31,264 - __main__ - INFO - Login attempt for username: sam
+2025-09-19 21:56:33,405 - __main__ - WARNING - Login failed - user not found: sam
+2025-09-19 21:56:42,157 - __main__ - INFO - Login attempt for username: sam 
+2025-09-19 21:56:44,713 - __main__ - INFO - Login successful for user: sam 
+2025-09-19 21:56:59,204 - __main__ - INFO - User sam  viewed their information
+2025-09-19 21:57:31,604 - __main__ - INFO - Application exited by user
+2025-09-21 17:57:02,991 - __main__ - INFO - Application initialized
+2025-09-21 17:57:22,739 - __main__ - INFO - User attempting to create account with username: sam
+2025-09-21 17:58:05,508 - __main__ - INFO - User account created successfully: sam
+2025-09-23 18:53:25,150 - __main__ - INFO - Application initialized
+2025-09-23 18:53:32,237 - __main__ - INFO - User attempting to create account with username: sam
+2025-09-23 18:53:32,238 - __main__ - WARNING - Username already exists: sam
+2025-09-23 18:53:41,619 - __main__ - INFO - User attempting to create account with username: sam
+2025-09-23 18:53:41,621 - __main__ - WARNING - Username already exists: sam
+2025-09-23 18:53:56,067 - __main__ - INFO - Login attempt for username: momo
+2025-09-23 18:53:58,648 - __main__ - WARNING - Login failed - user not found: momo
+2025-09-23 18:54:10,612 - __main__ - INFO - User attempting to create account with username: mom
+2025-09-23 18:56:41,346 - __main__ - INFO - User account created successfully: mom
+2025-09-23 19:05:11,661 - __main__ - INFO - Login attempt for username: sam
+2025-09-23 19:05:13,841 - __main__ - INFO - Login successful for user: sam
+2025-09-23 19:05:23,579 - __main__ - INFO - User sam attempting to edit account to: sami
+2025-09-23 19:05:39,456 - __main__ - INFO - User account updated successfully: sami
+2025-09-23 19:06:35,266 - __main__ - INFO - User sami attempting to edit account to: samira
+2025-09-23 19:06:41,426 - __main__ - INFO - User account updated successfully: samira
+2025-09-23 19:23:29,743 - __main__ - INFO - User samira attempting to deposit $200
+2025-09-23 19:23:35,893 - __main__ - INFO - Deposit successful for user: samira
+2025-09-23 19:26:57,293 - __main__ - INFO - User samira checked balance
+2025-09-23 19:27:24,953 - __main__ - INFO - User samira viewing reservations
+2025-09-23 19:28:00,231 - __main__ - INFO - User samira attempting to change password
+2025-09-23 19:28:18,372 - __main__ - INFO - Password changed successfully for user: samira
+2025-09-23 19:28:40,843 - __main__ - INFO - User samira logged out
+2025-09-23 19:28:42,249 - __main__ - INFO - Application exited by user
+2025-10-01 17:52:40,837 - __main__ - INFO - Application initialized
+2025-10-01 17:52:59,165 - __main__ - INFO - User attempting to create account with username: shayan
+2025-10-01 17:54:41,606 - __main__ - INFO - User account created successfully: shayan
+2025-10-01 17:55:43,416 - __main__ - WARNING - Invalid menu option selected: 
+2025-10-01 17:55:49,484 - __main__ - INFO - Login attempt for username: shayan
+2025-10-01 17:55:52,861 - __main__ - INFO - Login successful for user: shayan
+2025-10-01 17:56:15,591 - __main__ - INFO - User shayan logged out
+2025-10-01 17:56:19,108 - __main__ - INFO - Application exited by user
+2025-10-03 14:27:42,927 - __main__ - INFO - Application initialized
+2025-10-03 14:28:29,756 - __main__ - INFO - User attempting to create account with username: sina
+2025-10-03 14:30:45,297 - __main__ - INFO - User account created successfully: sina
+2025-10-03 14:31:11,116 - __main__ - INFO - Login attempt for username: sina
+2025-10-03 14:31:13,704 - __main__ - INFO - Login successful for user: sina
+2025-10-03 14:31:26,819 - __main__ - INFO - User sina viewed their information
+2025-10-03 14:32:12,576 - __main__ - INFO - User sina attempting to change password
+2025-10-03 14:32:46,189 - __main__ - INFO - Password changed successfully for user: sina
+2025-10-03 14:35:07,317 - __main__ - INFO - User sina attempting to reserve 5 tickets for movie 1 at 10:00
+2025-10-03 14:36:18,889 - __main__ - WARNING - Payment failed for reservation: Reservation successful for Movie Title at 10:00. Price: $37.50
+2025-10-03 14:37:15,741 - __main__ - INFO - User sina checked balance
+2025-10-03 14:37:22,389 - __main__ - INFO - User sina logged out
+2025-10-03 14:37:29,783 - __main__ - INFO - Application exited by user

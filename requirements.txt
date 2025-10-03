@@ -1,0 +1,16 @@
+
+pytest==7.4.0
+pytest-mock==3.11.1
+Faker==18.11.2
+
+# Standard Library 
+# uuid
+# hashlib
+# sys
+# getpass
+# datetime
+# decimal
+# json
+# os
+# argparse
+# logging
